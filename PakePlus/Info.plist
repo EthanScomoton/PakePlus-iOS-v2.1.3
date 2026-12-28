@@ -2,16 +2,26 @@
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
 <plist version="1.0">
 <dict>
+	<key>BASE_URL</key>
+	<string>https://pakeplus.com/</string>
 	<key>CFBundleDisplayName</key>
 	<string>PakePlus</string>
+	<key>DEBUG</key>
+	<false/>
+	<key>FULLSCREEN</key>
+	<false/>
 	<key>NSAppTransportSecurity</key>
 	<dict>
-		<key>NSAllowsArbitraryLoads</key>
-		<true/>
+		<key>NSAllowsArbitraryLoadsInWebContent</key>
+		<false/>
 	</dict>
 	<key>NSCameraReactionEffectGesturesEnabledDefault</key>
 	<true/>
-	<key>BASE_URL</key>
-	<string>https://pakeplus.com/</string>
+	<key>PP_START</key>
+	<string>demo</string>
+	<key>SAFEAREA</key>
+	<string>all</string>
+	<key>USERAGENT</key>
+	<string></string>
 </dict>
 </plist>
